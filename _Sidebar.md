@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/brand/winpersistscope-mark.svg" width="76" alt="WinPersistScope" />
+  <a href="https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki">
+    <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/brand/winpersistscope-mark.svg" width="76" alt="WinPersistScope" />
+  </a>
 </p>
 
 <p align="center">
@@ -14,20 +16,20 @@
 
 - [Home](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
 - [Judges' Guide](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/JUDGES-GUIDE.md)
-- Getting Started
+- [Getting Started](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Getting-Started)
 
 ### <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/layers.svg" width="20" alt="" /> Explore
 
-- Graph Exploration
-- Agent SMITH
-- Powered by Relate
+- [Graph Exploration](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Graph-Exploration)
+- [Agent SMITH](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Agent-SMITH)
+- [Powered by Relate](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Powered-by-Relate)
 
 ### <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/cpu.svg" width="20" alt="" /> Understand
 
-- Architecture & Governance
-- Research & Scientific Evidence
-- Safety, Privacy & Limitations
-- Roadmap
+- [Architecture & Governance](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Architecture-%26-Governance)
+- [Research & Scientific Evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Research-%26-Scientific-Evidence)
+- [Safety, Privacy & Limitations](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Safety,-Privacy-%26-Limitations)
+- [Roadmap](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Roadmap)
 
 ---
 

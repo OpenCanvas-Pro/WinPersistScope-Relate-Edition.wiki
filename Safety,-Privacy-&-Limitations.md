@@ -172,7 +172,7 @@ The project's complete distribution privacy review remains pending.
 
 No LGPD, GDPR or other regulatory compliance certification is claimed.
 
-Read the official [Privacy Notice — Draft](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md) for the current documented position.
+Read the official [Privacy Notice](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md) for the current documented position.
 
 ---
 
@@ -282,7 +282,7 @@ The Relate Edition contribution policy does not restrict the rights granted by t
 The following repository documents remain the primary references for project policies.
 
 - [Security Policy](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/SECURITY.md)
-- [Privacy Notice — Draft](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md)
+- [Privacy Notice](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md)
 - [MIT License](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/LICENSE)
 - [Third-Party Notices](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/THIRD-PARTY-NOTICES.md)
 - [Contribution Policy](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/CONTRIBUTING.md)

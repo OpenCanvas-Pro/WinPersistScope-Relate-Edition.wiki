@@ -76,7 +76,7 @@ Read the complete [Safety, Privacy & Limitations](https://github.com/OpenCanvas-
 
 - [MIT License](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/LICENSE)
 - [Security Policy](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/SECURITY.md)
-- [Privacy Notice — Draft](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md)
+- [Privacy Notice](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md)
 - [Third-Party Notices](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/THIRD-PARTY-NOTICES.md)
 - [Contribution Policy](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/CONTRIBUTING.md)
 

@@ -314,10 +314,6 @@ The maintainer may revise research priorities as new evidence, technological cap
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/brand/winpersistscope-mark.svg" width="64" alt="WinPersistScope" />
-</p>
-
-<p align="center">
   <b>From recorded observations to governed graph intelligence.</b><br>
   <sub>WinPersistScope Research Program · OpenCanvas Pro™ · 2026</sub>
 </p>

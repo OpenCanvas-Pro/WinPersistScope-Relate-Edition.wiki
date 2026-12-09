@@ -1,6 +1,4 @@
-&lt;p align="center"&gt;
-  &lt;img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/brand/WinPersistScope-Relate-Hero.png" width="100%" alt="WinPersistScope Relate Edition"&gt;
-&lt;/p&gt;
+![WinPersistScope Relate Edition](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/brand/WinPersistScope-Relate-Hero.png)
 
 # Welcome to WinPersistScope Relate Edition
 
@@ -14,7 +12,7 @@ This Wiki provides a structured path through the application, its architecture, 
 
 ---
 
-## &lt;img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/mission.svg" width="25" height="25"&gt; 01 — Discover
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/mission.svg" width="25" height="25" alt="" /> 01 — Discover
 
 Start here to understand the project and its intended use.
 
@@ -25,7 +23,7 @@ Start here to understand the project and its intended use.
 
 ---
 
-## &lt;img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/layers.svg" width="25" height="25"&gt; 02 — Explore
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/layers.svg" width="25" height="25" alt="" /> 02 — Explore
 
 Discover the application and its investigation capabilities.
 
@@ -37,7 +35,7 @@ Discover the application and its investigation capabilities.
 
 ---
 
-## &lt;img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/cpu.svg" width="25" height="25"&gt; 03 — Understand
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/cpu.svg" width="25" height="25" alt="" /> 03 — Understand
 
 Explore the technical and scientific foundations of the project.
 
@@ -50,7 +48,7 @@ Explore the technical and scientific foundations of the project.
 
 ---
 
-## &lt;img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/safety.svg" width="25" height="25"&gt; Research Preview
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/safety.svg" width="25" height="25" alt="" /> Research Preview
 
 This edition operates on admitted synthetic datasets. Recorded evidence does not establish execution, maliciousness or global absence.
 
@@ -60,7 +58,7 @@ Public application distribution remains subject to qualification.
 
 ---
 
-## &lt;img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/book.svg" width="25" height="25"&gt; Official Resources
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/book.svg" width="25" height="25" alt="" /> Official Resources
 
 - [GitHub Repository](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition)
 - [Judges' Guide](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/JUDGES-GUIDE.md)
@@ -71,12 +69,12 @@ Public application distribution remains subject to qualification.
 
 ---
 
-&lt;p align="center"&gt;
-  &lt;img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/brand/winpersistscope-mark.svg" width="64" alt="WinPersistScope"&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/brand/winpersistscope-mark.svg" width="64" alt="WinPersistScope" />
+</p>
 
-&lt;p align="center"&gt;
-  &lt;b&gt;WinPersistScope Relate Edition&lt;/b&gt;&lt;br&gt;
-  An open-source project by &lt;b&gt;OpenCanvas Pro™&lt;/b&gt;&lt;br&gt;
+<p align="center">
+  <b>WinPersistScope Relate Edition</b><br>
+  An open-source project by <b>OpenCanvas Pro™</b><br>
   Created and maintained by Lucindo Tomiosso Jr.
-&lt;/p&gt;
+</p>

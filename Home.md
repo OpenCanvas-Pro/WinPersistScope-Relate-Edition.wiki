@@ -18,8 +18,8 @@ Start here to understand the project and its intended use.
 
 | Page | Description |
 |---|---|
-| Judges' Guide | Recommended evaluation paths for hackathon judges. |
-| Getting Started | System requirements, environment verification and application setup. |
+| [**Judges' Guide**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/JUDGES-GUIDE.md) | Recommended evaluation paths for hackathon judges. |
+| [**Getting Started**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Getting-Started) | System requirements, environment verification and application setup. |
 
 ---
 
@@ -29,9 +29,9 @@ Discover the application and its investigation capabilities.
 
 | Page | Description |
 |---|---|
-| Graph Exploration | Interactive layouts, progressive exploration and structural visualization. |
-| Agent SMITH | Governed local AI and evidence-grounded investigations. |
-| Powered by Relate | Native graph capabilities, integration boundaries and utilization matrix. |
+| [**Graph Exploration**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Graph-Exploration) | Interactive layouts, progressive exploration and structural visualization. |
+| [**Agent SMITH**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Agent-SMITH) | Governed local AI and evidence-grounded investigations. |
+| [**Powered by Relate**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Powered-by-Relate) | Native graph capabilities, integration boundaries and utilization matrix. |
 
 ---
 
@@ -41,31 +41,50 @@ Explore the technical and scientific foundations of the project.
 
 | Page | Description |
 |---|---|
-| Architecture & Governance | Application components, evidence contracts and controlled execution. |
-| Research & Scientific Evidence | Foundational literature, experimental methodology and research results. |
-| Safety, Privacy & Limitations | Read-only investigation boundaries and responsible use. |
-| Roadmap | Future research and development opportunities. |
+| [**Architecture & Governance**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Architecture-%26-Governance) | Application components, evidence contracts and controlled execution. |
+| [**Research & Scientific Evidence**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Research-%26-Scientific-Evidence) | Foundational literature, experimental methodology and research results. |
+| [**Safety, Privacy & Limitations**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Safety,-Privacy-%26-Limitations) | Read-only investigation boundaries and responsible use. |
+| [**Roadmap**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Roadmap) | Future research and development opportunities. |
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/safety.svg" width="25" height="25" alt="" /> Research Preview
 
-This edition operates on admitted synthetic datasets. Recorded evidence does not establish execution, maliciousness or global absence.
+> [!IMPORTANT]
+> This edition operates on admitted synthetic datasets. Recorded evidence does not establish execution, maliciousness or global absence.
 
 The application is not an antivirus, malware detection product or replacement for professional incident response.
 
 Public application distribution remains subject to qualification.
 
+Read the complete [Safety, Privacy & Limitations](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Safety,-Privacy-%26-Limitations) page for additional information.
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/book.svg" width="25" height="25" alt="" /> Official Resources
 
-- [GitHub Repository](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition)
+### Project documentation
+
+- [GitHub Repository — Relate Edition](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition)
 - [Judges' Guide](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/JUDGES-GUIDE.md)
 - [Documentation Index](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/tree/main/docs)
 - [Research Documentation](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/tree/main/docs/research)
+- [Relate Capability Utilization Matrix](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/architecture/RELATE-CAPABILITY-UTILIZATION-MATRIX.md)
+- [Agent SMITH Investigation Cookbook](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md)
+
+### Policies and licensing
+
 - [MIT License](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/LICENSE)
-- [OpenCanvas Pro](https://www.opencanvaspro.com)
+- [Security Policy](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/SECURITY.md)
+- [Privacy Notice — Draft](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md)
+- [Third-Party Notices](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/THIRD-PARTY-NOTICES.md)
+- [Contribution Policy](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/CONTRIBUTING.md)
+
+### Project ecosystem
+
+- [WinPersistScope Desktop Project](https://github.com/Lukskywalkerman/WinPersistScope) — Continued development and community collaboration under its own contribution policy.
+- [OpenCanvas Pro](https://www.opencanvaspro.com) — Project developer.
+- [Relate Documentation](https://relatedb.ai/docs/) — Graph database technology.
 
 ---
 

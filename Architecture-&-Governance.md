@@ -1,0 +1,299 @@
+[Home](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki) · [Agent SMITH](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Agent-SMITH) · [Powered by Relate](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Powered-by-Relate)
+
+# <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/cpu.svg" width="32" height="32" alt="" /> Architecture & Governance
+
+WinPersistScope Relate Edition is designed around a separation of responsibilities between interactive visualization, graph storage, semantic interpretation, operational authorization and evidence validation.
+
+The architecture places application-controlled contracts above language-model proposals.
+
+Its objective is bounded and auditable investigation assistance, rather than unrestricted autonomous execution.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/mission.svg" width="25" height="25" alt="" /> Architectural Principles
+
+| Principle | Design objective |
+|---|---|
+| Local-first | Keep graph retrieval and optional model inference local. |
+| Separation of authority | Distinguish model proposals from operational authorization. |
+| Dataset admission | Restrict investigations to admitted graph identities. |
+| Bounded execution | Execute supported operations under explicit contracts. |
+| Evidence grounding | Associate answers with retrieved and validated facts. |
+| Traceability | Expose supporting evidence and execution information. |
+| Controlled abstention | Reject or clarify requests that cannot be safely or adequately answered. |
+| Scientific integrity | Preserve negative results, uncertainties and historical evidence. |
+
+These principles describe the architecture and its research objectives, not an independent security certification.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/layers.svg" width="25" height="25" alt="" /> System Components
+
+| Component | Responsibility |
+|---|---|
+| WPF Desktop Application | User interface and investigation workspace |
+| MSAGL and WPF Visualization | Interactive graph presentation |
+| Workspace Python Runtime | Workspace and graph integration support |
+| SMITH Python Runtime | Governed natural-language investigation support |
+| Host Semantic Policy | Intent assessment and operation admission |
+| Supervised Execution Bridge | Controlled interaction with the graph engine |
+| Relate 1.2.0 | Local graph storage and bounded retrieval |
+| Ollama | Optional local inference runtime |
+| Gemma 4 | Approved experimental language-model profile |
+| Evidence Validation | Fact binding, claim validation and response constraints |
+
+The two Python runtime roles are explicitly distinguished in the integrated Research Preview.
+
+Relate is accessed through a supervised CLI rather than native in-process .NET embedding.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/cpu.svg" width="25" height="25" alt="" /> Conceptual System Architecture
+
+```mermaid
+flowchart TD
+    U[Human Investigator] --> UI[WPF Investigation Workspace]
+
+    UI --> VIS[Interactive Visualization]
+    UI --> G[Guided Investigation]
+    UI --> S[Agent SMITH]
+
+    S <--> AI[Optional Local Gemma 4]
+
+    G --> H[Host Policy and Admission]
+    S --> H
+
+    H --> B[Supervised Execution Bridge]
+    H --> C[Controlled Clarification or Rejection]
+
+    B --> R[Relate CLI]
+    R <--> D[(Admitted Graph Snapshot)]
+
+    B --> V[Evidence Binding and Validation]
+    V --> A[Bounded Response]
+    A --> E[Supporting Evidence and Execution Details]
+
+    C --> UI
+```
+
+The diagram illustrates conceptual responsibilities, not an exhaustive component diagram or runtime call trace.
+
+Local schema answers, deterministic responses and other supported paths may not require model inference or graph retrieval.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/safety.svg" width="25" height="25" alt="" /> Operational Authority
+
+The central governance mechanism separates language-model interpretation from execution authority.
+
+| Actor or component | Authority |
+|---|---|
+| Human investigator | Select datasets and submit investigation requests. |
+| Language model | Assist with interpretation and bounded planning. |
+| Application host | Assess intent, enforce policy and admit supported operations. |
+| Execution bridge | Perform authorized and supervised operations. |
+| Relate engine | Execute permitted graph queries. |
+| Validation layer | Evaluate returned facts and applicable answer obligations. |
+
+The language model does not receive unrestricted Cypher access, arbitrary command execution or graph-write authority.
+
+The integrated preview uses the following execution policy:
+
+`PRODUCT_GOVERNED_READ_ONLY`
+
+This policy differs from the historical manual-consent research protocol.
+
+The change in product workflow does not retroactively modify the requirements of historical experiments.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/json.svg" width="25" height="25" alt="" /> Dataset Identity and Admission
+
+The application operates on explicitly admitted synthetic graph snapshots.
+
+Dataset admission establishes the permitted investigation context.
+
+| Control | Purpose |
+|---|---|
+| Dataset identity | Distinguish admitted investigation corpora. |
+| Snapshot integrity | Check the expected local data representation. |
+| Entity authentication | Resolve subjects against the admitted context. |
+| Schema constraints | Restrict operations to supported structural contracts. |
+| Generation-specific admission | Associate investigation authority with the active admitted context. |
+
+Matching graph counts do not establish graph identity.
+
+The presence of a recorded entity in one corpus does not establish its presence in another.
+
+Integrity verification does not independently prove the authenticity of real-world endpoint observations.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/evidence.svg" width="25" height="25" alt="" /> Evidence Contracts
+
+The application distinguishes several layers of information.
+
+| Information layer | Meaning |
+|---|---|
+| Recorded observation | An attribute or relationship contained in the admitted dataset. |
+| Visual context | Information presented by the graph workspace. |
+| Retrieved fact | A record returned within an authorized investigation. |
+| Validated claim | An applicable claim assessed against admitted evidence. |
+| Generated narrative | A bounded explanation of the investigation result. |
+| Execution information | Operational details associated with the investigation. |
+
+These layers are related but not interchangeable.
+
+Ghosted visual context is not automatically admitted as answer evidence.
+
+Recorded provenance pointers identify documentary locations; they do not independently authenticate or reopen the original source material.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/findings.svg" width="25" height="25" alt="" /> Intent Preservation and Answer Sufficiency
+
+A central research question is whether the system can preserve the investigator's intended operation while producing an evidence-supported answer.
+
+These are separate requirements.
+
+An answer may be grounded in valid retrieved facts and still address the wrong question.
+
+The research architecture therefore distinguishes:
+
+- Semantic interpretation.
+- Requested operation and subject.
+- Relationship direction.
+- Authorization and answerability.
+- Evidence retrieval.
+- Claim validation.
+- Answer sufficiency.
+
+Controlled clarification or rejection can prevent an unsupported operation, but unnecessary abstention remains a functional limitation.
+
+Correct containment must not be confused with correct semantic interpretation.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/safety.svg" width="25" height="25" alt="" /> Controlled Investigation Lifecycle
+
+The following diagram describes a simplified conceptual decision process.
+
+```mermaid
+flowchart TD
+    A[Investigation request] --> B{Supported intent and context?}
+
+    B -->|No or uncertain| C[Clarify or reject]
+    B -->|Yes| D{Operation admitted?}
+
+    D -->|No| C
+    D -->|Yes| E[Authorized investigation]
+
+    E --> F[Retrieve or resolve recorded information]
+    F --> G{Applicable evidence obligations satisfied?}
+
+    G -->|Yes| H[Bounded evidence-grounded answer]
+    G -->|No or uncertain| I[Controlled limited response or fallback]
+```
+
+This is a conceptual representation of the governance approach, not a claim that every runtime request follows an identical sequence.
+
+Technical failures, semantic failures, policy rejection and insufficient evidence must remain distinguishable.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/settings.svg" width="25" height="25" alt="" /> Execution and Environment Boundaries
+
+Core graph exploration is distinct from optional local AI readiness.
+
+| Control | Purpose |
+|---|---|
+| Environment verification | Assess required dependency states. |
+| Model identity verification | Establish compatibility with the approved model profile. |
+| Model preparation | Prepare the already validated local model. |
+| Investigation admission | Determine whether the requested operation is permitted. |
+
+A successful dependency check does not authorize every investigation.
+
+Model availability does not establish semantic correctness.
+
+The application does not authorize the execution of recorded endpoint commands.
+
+Governed read-only investigation does not mean that installation, application state, exports or dependency management perform no local filesystem writes.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/book.svg" width="25" height="25" alt="" /> Auditability and Research Evidence
+
+The research program distinguishes multiple evidence populations.
+
+| Evidence type | Interpretation |
+|---|---|
+| Development experiments | Evaluation of candidate implementations and model behavior. |
+| Offline verification | Contract, component and deterministic checks. |
+| Local execution | Recorded observations from actual runtime operations. |
+| Maintainer observations | Reported application behavior within a documented procedure. |
+| Historical documentary evidence | Preserved records and provenance references. |
+| NOT_RUN | Qualification or experiment not performed. |
+| UNKNOWN | Information not established by available evidence. |
+
+A successful component test does not establish complete application qualification.
+
+Historical test populations must not be combined into a single accuracy measure without a valid experimental basis.
+
+Negative results, missing telemetry and protocol deviations remain part of the scientific record.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/findings.svg" width="25" height="25" alt="" /> Architectural Lessons From Research
+
+The research identified several limitations that informed the architecture.
+
+| Observation | Architectural implication |
+|---|---|
+| Grounded answers may address the wrong intent. | Evaluate semantic interpretation separately from evidence grounding. |
+| Additional native structural context did not improve the evaluated R1.8B candidate. | Require empirical qualification of context-enrichment strategies. |
+| Valid structured output did not establish semantic correctness in Level B.2. | Validate semantic obligations beyond output schema. |
+| Historical directional formulations produced functional failures. | Preserve direction-sensitive cases and explicit semantic boundaries. |
+| Some invocation telemetry remained inconclusive. | Improve request-bound observability without manufacturing missing measurements. |
+| External telemetry transfer was rejected under current contracts. | Keep dataset admission and transfer qualification explicit. |
+
+These findings describe recorded experimental results and their design implications.
+
+They do not establish universal causal conclusions about language models or graph-based investigation.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/safety.svg" width="25" height="25" alt="" /> Current Qualification Boundaries
+
+The Research Preview remains limited to:
+
+- Two admitted synthetic graph datasets.
+- Selected experimental natural-language investigation operations.
+- English-language investigation.
+- Governed read-only retrieval.
+- One-hop SMITH connection retrieval.
+- At most 32 retrieved SMITH facts.
+
+Independent negative-dispatch and transition evidence remains incomplete.
+
+Unrestricted semantic generalization, arbitrary external dataset admission, complete distribution qualification and production security certification are not established.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/book.svg" width="25" height="25" alt="" /> Authoritative Technical Documents
+
+The Wiki provides an editorial architecture overview.
+
+The versioned repository documents remain the primary references for historical evidence, implementation boundaries and research classifications.
+
+- [Architecture — Integrated Research Preview](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/architecture/README.md)
+- [How We Use Relate](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/architecture/HOW-WE-USE-RELATE.md)
+- [Relate Capability Utilization Matrix](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/architecture/RELATE-CAPABILITY-UTILIZATION-MATRIX.md)
+- [Agent SMITH Consolidated Research Report](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/research/agent-smith/RESEARCH-REPORT.md)
+- [Agent SMITH Investigation Cookbook](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md)
+- [Security Policy](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/SECURITY.md)
+- [Privacy Notice — Draft](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md)
+
+---
+
+[Return to Wiki Home](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)

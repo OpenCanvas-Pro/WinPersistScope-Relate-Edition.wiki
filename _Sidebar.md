@@ -36,6 +36,11 @@
 ### <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/book.svg" width="20" alt="" /> Resources
 
 - [GitHub Repository](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition)
+- [Download Research Preview](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate)
+- [Installation Guide](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SETUP.md)
+- [Official Video](https://www.youtube.com/watch?v=PIcwgZKBZEg)
+- [Devpost — Hackathon Submission](https://devpost.com/software/winpersistscope-relate-edition)
+- [Screenshot Gallery](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SCREENSHOT-GALLERY.md)
 - [Documentation Index](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/tree/main/docs)
 - [MIT License](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/LICENSE)
 - [OpenCanvas Pro](https://www.opencanvaspro.com)

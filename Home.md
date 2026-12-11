@@ -12,6 +12,17 @@ This Wiki provides a structured path through the application, its architecture, 
 
 ---
 
+## Official Demonstration & Hackathon Submission
+
+[Watch the official demonstration — YouTube (1:55)](https://www.youtube.com/watch?v=PIcwgZKBZEg)
+
+[Neo4j Relate Hackathon 2026 — Devpost submission](https://devpost.com/software/winpersistscope-relate-edition)
+
+[Official Screenshot Gallery](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SCREENSHOT-GALLERY.md)
+
+WinPersistScope — From recorded observations to governed graph intelligence.
+---
+
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/mission.svg" width="25" height="25" alt="" /> 01 — Discover
 
 Start here to understand the project and its intended use.
@@ -85,3 +96,5 @@ Read the complete [Safety, Privacy & Limitations](https://github.com/OpenCanvas-
 - [WinPersistScope Desktop Project](https://github.com/Lukskywalkerman/WinPersistScope) — Continued development and community collaboration under its own contribution policy.
 - [OpenCanvas Pro](https://www.opencanvaspro.com) — Project developer.
 - [Relate Documentation](https://relatedb.ai/docs/) — Graph database technology.
+
+

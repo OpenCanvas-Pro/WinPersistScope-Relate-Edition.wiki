@@ -8,7 +8,9 @@ The long-term vision is to evolve Windows persistence investigation from isolate
 
 Future development will remain guided by explicit evidence contracts, operational safety, scientific validation and responsible AI integration.
 
-This roadmap describes research directions and engineering intentions, not delivery commitments or currently implemented features.
+**Research Preview v0.1.0 · Public release approved December 10, 2026 · Hackathon submission published.**
+
+This roadmap distinguishes the delivered research milestone from prospective research directions and engineering intentions. Future horizons are not delivery commitments or claims of currently implemented features.
 
 ---
 
@@ -45,7 +47,6 @@ The Desktop Edition remains the principal environment for ongoing WinPersistScop
 Research findings and selected technological contributions may inform future Desktop Edition development, subject to compatibility, validation and maintainer approval.
 
 - [WinPersistScope Relate Edition](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition)
-- [WinPersistScope Desktop Project](https://github.com/Lukskywalkerman/WinPersistScope)
 
 ---
 
@@ -54,7 +55,7 @@ Research findings and selected technological contributions may inform future Des
 The following horizons represent a proposed research and engineering progression.
 
 ```mermaid
-flowchart TD
+flowchart LR
     A[Relate Edition Research Preview] --> B[Preserved Hackathon Research Milestone]
     A --> C[Evaluation of Transferable Contributions]
     C --> D[Desktop Architecture Consolidation]
@@ -63,11 +64,20 @@ flowchart TD
     E --> G[Expanded Evidence Qualification]
     F --> G
     G --> H[Future Integrated Investigation Environment]
+
+    classDef workspace fill:#102D3D,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    classDef ai fill:#302744,stroke:#C4ABF0,color:#F5EFFF,stroke-width:2px
+    classDef policy fill:#382F22,stroke:#FFCA66,color:#FFF3D6,stroke-width:2px
+    classDef evidence fill:#123C35,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    class A,B evidence
+    class C,G policy
+    class D,E,H workspace
+    class F ai
 ```
 
 The diagram represents a strategic direction, not an approved implementation schedule.
 
-Each transition requires its own engineering and qualification decisions.
+Each transition requires its own engineering and qualification decisions. The published milestone is preserved separately from any proposed transfer to the Desktop Edition. Colors distinguish architectural roles and research themes, not acceptance status.
 
 ---
 
@@ -75,16 +85,20 @@ Each transition requires its own engineering and qualification decisions.
 
 The immediate objective is to preserve the hackathon research milestone with clear documentation, reproducible artifacts where available and explicit qualification boundaries.
 
-| Workstream | Objective |
+| Workstream | Status at the public research milestone |
 |---|---|
-| Distribution qualification | Validate the intended application package and supported environment. |
-| Dependency verification | Document required and optional runtime components. |
-| Installation documentation | Provide reviewed and reproducible setup instructions. |
-| Research documentation | Preserve experimental results and limitations. |
-| Demonstration materials | Present actual application behavior and supported investigation paths. |
-| Repository preservation | Maintain the identity and integrity of the submitted research milestone. |
+| Distribution qualification | Bounded Windows validation completed; portable package and checksums published. |
+| Dependency verification | Required Core and optional local AI runtimes documented; selected readiness checks exercised. |
+| Installation documentation | Setup and troubleshooting instructions published. |
+| Research documentation | Historical results, negative findings and limitations documented. |
+| Demonstration materials | Official video, screenshot gallery and Devpost submission published. |
+| Repository preservation | Published research milestone; ongoing documentation and integrity stewardship. |
 
-Completion depends on the applicable qualification and publication requirements.
+The portable Research Preview was approved by the maintainer on December 10, 2026 and published with checksums, source code, operational resources and both admitted persistent Relate datasets. Bounded Windows validation and private reconciliation of original execution receipts were completed. The official demonstration and hackathon submission are published.
+
+This milestone does not establish comprehensive security, privacy, redistribution, production or universal environment qualification. Preservation and documentation maintenance remain ongoing responsibilities.
+
+See [Release Status](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/RELEASE-STATUS.md) for the validated scope and limitations.
 
 ---
 
@@ -190,9 +204,18 @@ flowchart TD
     E --> V[Evidence Validation]
     V --> R[Bounded Investigation Response]
     R --> U
+
+    classDef workspace fill:#102D3D,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    classDef ai fill:#302744,stroke:#C4ABF0,color:#F5EFFF,stroke-width:2px
+    classDef policy fill:#382F22,stroke:#FFCA66,color:#FFF3D6,stroke-width:2px
+    classDef evidence fill:#123C35,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    class U workspace
+    class G,V policy
+    class E,R evidence
+    class A,M ai
 ```
 
-This is a proposed future architecture.
+This is a proposed future architecture. The diagram does not imply that all three graph layers are implemented or that audit or memory records are automatically accepted as evidence.
 
 The Evidence Graph concept is present in the current Research Preview. The independent Investigation Audit Graph and Governed Memory Graph remain research proposals.
 
@@ -275,11 +298,19 @@ flowchart TD
     F --> H{Integration approved?}
     H -->|Yes| I[Bounded integration and regression checks]
     H -->|No| J[Retain research artifact]
+
+    classDef workspace fill:#102D3D,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    classDef ai fill:#302744,stroke:#C4ABF0,color:#F5EFFF,stroke-width:2px
+    classDef policy fill:#382F22,stroke:#FFCA66,color:#FFF3D6,stroke-width:2px
+    classDef evidence fill:#123C35,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    class A,C workspace
+    class B,D,E,F,G,H,J policy
+    class I evidence
 ```
 
 This is a proposed engineering and research governance lifecycle.
 
-A successful isolated evaluation does not automatically authorize product integration.
+A successful isolated evaluation does not automatically authorize product integration. The diagram is a proposed decision process, not a record of completed gates.
 
 Future capabilities must demonstrate compatibility with evidence integrity, operational authorization, privacy and the applicable safety requirements.
 
@@ -304,12 +335,21 @@ The maintainer may revise research priorities as new evidence, technological cap
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/book.svg" width="25" height="25" alt="" /> Further Reading
 
-- [WinPersistScope Desktop Project](https://github.com/Lukskywalkerman/WinPersistScope)
 - [Relate Capability Utilization Matrix](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/architecture/RELATE-CAPABILITY-UTILIZATION-MATRIX.md)
 - [Agent SMITH Consolidated Research Report](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/research/agent-smith/RESEARCH-REPORT.md)
 - [Foundational Research Report](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/research/literature/RESEARCH-REPORT.md)
 - [Architecture & Governance](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Architecture-%26-Governance)
 - [Safety, Privacy & Limitations](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Safety,-Privacy-%26-Limitations)
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/book.svg" width="25" height="25" alt="" /> Published Research Milestone
+
+- [Public Research Preview v0.1.0](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate)
+- [Release Status](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/RELEASE-STATUS.md)
+- [Official demonstration — YouTube (1:55)](https://www.youtube.com/watch?v=PIcwgZKBZEg)
+- [Neo4j Relate Hackathon — Devpost submission](https://devpost.com/software/winpersistscope-relate-edition)
+- [Official Screenshot Gallery](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SCREENSHOT-GALLERY.md)
 
 ---
 

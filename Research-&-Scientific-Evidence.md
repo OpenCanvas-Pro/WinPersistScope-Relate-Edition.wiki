@@ -135,7 +135,7 @@ A component check, model response, retrieval operation, maintainer observation a
 The research program evolved through multiple experimental stages.
 
 ```mermaid
-flowchart TD
+flowchart LR
     A[Foundational persistence research] --> B[Evidence contracts and synthetic verification]
     B --> C[Graph representation and Relate integration]
     C --> D[Controlled model experiments]
@@ -143,9 +143,18 @@ flowchart TD
     E --> F[Governed retrieval and evidence validation]
     F --> G[Dataset variation and investigation recipes]
     G --> H[Integrated Research Preview]
+
+    classDef workspace fill:#102D3D,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    classDef ai fill:#302744,stroke:#C4ABF0,color:#F5EFFF,stroke-width:2px
+    classDef policy fill:#382F22,stroke:#FFCA66,color:#FFF3D6,stroke-width:2px
+    classDef evidence fill:#123C35,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    class A,B,C workspace
+    class D,E ai
+    class F policy
+    class G,H evidence
 ```
 
-This diagram summarizes the research trajectory rather than a controlled causal improvement curve.
+This diagram summarizes the research trajectory rather than a controlled causal improvement curve. Colors distinguish research foundations and graph engineering (blue/teal), model and semantic experiments (purple), governance (amber), and evidence-oriented integration (green/teal). They do not indicate qualification status.
 
 ### Selected research milestones
 
@@ -243,9 +252,42 @@ When this case is excluded, the complementary claims and answer coverage results
 
 The original protocol deviation remains part of the historical record.
 
-Formal Cookbook qualification remains pending.
+Formal qualification of the historical Cookbook under its original experimental protocol remains pending; bounded public release acceptance does not retroactively resolve that historical condition.
 
 See the [Agent SMITH Investigation Cookbook](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md) for the selected formulations and original evidence references.
+
+---
+
+## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/evidence.svg" width="25" height="25" alt="" /> Bounded Public Release Validation
+
+The maintainer approved the portable Research Preview v0.1.0 on December 10, 2026. Windows validation covered standard-user launch, admission of both synthetic datasets, deterministic Guided investigation on G02, optional local AI readiness and selected SMITH investigations. Original execution receipts were reconciled privately against the published package identity.
+
+### Same question, different recorded evidence
+
+> Describe the recorded attributes of TASK-0000.
+
+| Recorded attribute or displayed metric | G02 | G02-VAR-01 |
+|---|---|---|
+| Task | SyntheticTask | VarTaskPrimary |
+| State | Ready | Disabled |
+| Trigger count | 1 | 3 |
+| Supported claims | 9/9 | 9/9 |
+| Answer coverage | 9/9 | 9/9 |
+| Narrative coverage | 7/9 | 7/9 |
+
+[![Selected G02 investigation](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/12-smith-G02.png)](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/12-smith-G02.png)
+
+*Selected G02 investigation: recorded task attributes and displayed coverage metrics.*
+
+[![Selected G02-VAR-01 investigation](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/13-smith-G02-VAR-01.png)](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/13-smith-G02-VAR-01.png)
+
+*Selected G02-VAR-01 investigation: the same question, different admitted evidence.*
+
+Gemma participated in planning; the narrator call was withheld under the applicable budget policy, and the final answer was rendered deterministically from validated claims. These are selected release observations, not an independent generalization benchmark. They are not added to the historical research totals above.
+
+An earlier VAR planning timeout remains a documented limitation. The conversation text-click crash was corrected and its focused Windows regression passed. Later successful selected executions do not erase earlier negative results or establish unrestricted semantic coverage.
+
+See [Release Status](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/RELEASE-STATUS.md) for the bounded qualification scope. Historical Cookbook qualification, independent negative-dispatch and transition evidence, and production qualification are distinct from release acceptance.
 
 ---
 
@@ -352,7 +394,7 @@ The current research does not establish:
 - Complete public experimental reproducibility.
 - Independent production security certification.
 
-The Research Preview remains bounded to two admitted synthetic datasets and selected investigation operations.
+The public Research Preview remains bounded to two admitted synthetic datasets and selected English-language investigation operations. SMITH retrieval is governed read-only, limited to at most 32 retrieved facts and one-hop connections. Guided investigation is deterministic and G02-only.
 
 Recorded evidence does not independently establish execution, maliciousness, causality or global absence.
 
@@ -381,6 +423,15 @@ The following versioned documents provide the primary references for the project
 ### Research index
 
 - [Complete Research Documentation Index](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/tree/main/docs/research)
+
+---
+
+## Official Demonstration & Hackathon Submission
+
+- [Official demonstration — YouTube (1:55)](https://www.youtube.com/watch?v=PIcwgZKBZEg)
+- [Neo4j Relate Hackathon 2026 — Devpost submission](https://devpost.com/software/winpersistscope-relate-edition)
+- [Public Research Preview v0.1.0](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate)
+- [Official Screenshot Gallery](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SCREENSHOT-GALLERY.md)
 
 ---
 

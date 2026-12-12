@@ -10,6 +10,17 @@ WinPersistScope extends this foundation with a governed investigation environmen
 
 **Reference graph engine: Relate 1.2.0**
 
+**Storage mode:** single-file persistent local graph databases (`.rl`).
+
+**Public release:** [Research Preview v0.1.0](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate).
+
+[Official demonstration — YouTube (1:55)](https://www.youtube.com/watch?v=PIcwgZKBZEg) · [Hackathon submission — Devpost](https://devpost.com/software/winpersistscope-relate-edition)
+
+![Application overview showing the Relate engine and active synthetic dataset.](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/01-overview.png)
+
+*Application overview showing the Relate engine and active synthetic dataset.*
+
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/mission.svg" width="25" height="25" alt="" /> Why Relate?
@@ -128,6 +139,24 @@ They do not represent independently verified endpoint telemetry.
 
 Dataset identity, admission and integrity verification are WinPersistScope application responsibilities rather than native Relate cryptographic guarantees.
 
+![The two admitted synthetic datasets in the published application.](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/02-datasets.png)
+
+*The two admitted synthetic datasets in the published application.*
+
+### Persistent storage — download the actual Relate databases
+
+Each admitted snapshot uses a separate persistent `.rl` file. The application reopens existing snapshots rather than rebuilding them during dataset activation. Single-file storage supports portability, independent inspection and reproducible dataset comparisons.
+
+| Dataset | Persistent file | Repository resources |
+|---|---|---|
+| G02 | [Download database.rl](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/raw/refs/heads/main/resources/datasets/g02-rev55/database.rl) | [Dataset directory](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/tree/main/resources/datasets/g02-rev55) |
+| G02-VAR-01 | [Download database.rl](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/raw/refs/heads/main/resources/datasets/g02-var-01-rev1/database.rl) | [Dataset directory](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/tree/main/resources/datasets/g02-var-01-rev1) |
+
+The files can be independently inspected with Relate 1.2.0. Preserve the original files and their integrity metadata; use separate copies for any experiments that modify the database.
+
+[Relate 1.2.0 Windows x64 executable](https://github.com/relatedb/relate/releases/download/v1.2.0/relate-windows-amd64.exe) · [Official Setup Guide](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SETUP.md)
+
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/safety.svg" width="25" height="25" alt="" /> Governed Graph Retrieval
@@ -150,6 +179,18 @@ SMITH investigations remain bounded to one hop and at most 32 retrieved facts.
 Guided investigation on G02 includes separately defined structural investigation contracts.
 
 The language model is not authorized to issue unrestricted Cypher or modify the graph database.
+
+![Selected SMITH execution on G02-VAR-01: two outgoing HAS_ACTION relationships retrieved and highlighted.](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/14-smith-VAR-directed-relationships.png)
+
+*Selected SMITH execution on G02-VAR-01: two outgoing HAS_ACTION relationships retrieved and highlighted.*
+
+The question `Show outgoing recorded connections of TASK-0000.` illustrates directional retrieval relative to the subject. This selected execution displayed 2/2 claims validated, 2/2 answer coverage and 2/2 narrative coverage. These are contract-specific observations, not a general accuracy benchmark.
+
+
+![Supporting facts and execution details for the selected directed relationship investigation.](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/15-16-supporting-evidence-and-execution-details.png)
+
+*Supporting facts and execution details for the selected directed relationship investigation.*
+
 
 ---
 
@@ -184,6 +225,11 @@ These visualization features belong to the WPF/MSAGL/application layer rather th
 
 Interactive exploration of an already loaded graph does not necessarily execute a new database query on each interaction.
 
+![Structural grouping provided by the application visualization layer.](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/07-a-structural-groups.png)
+
+*Structural grouping provided by the application visualization layer.*
+
+
 See [Graph Exploration](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Graph-Exploration) for the visualization overview.
 
 ---
@@ -201,9 +247,21 @@ See [Graph Exploration](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate
 
 The integrated Research Preview offers deterministic Guided investigation on G02.
 
+![Deterministic Guided investigation on G02, without a language model.](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/10-guided-investigation.png)
+
+*Deterministic Guided investigation on G02, without a language model.*
+
+
+![Evidence Explorer exposing recorded provenance and investigation evidence.](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/11-evidence-explorer.png)
+
+*Evidence Explorer exposing recorded provenance and investigation evidence.*
+
+
 Agent SMITH provides selected experimental natural-language operations, subject to local AI readiness, semantic support and investigation admission.
 
 Earlier Gemma 3 experiments and historical manual-consent protocols are not the current product workflow.
+
+For a documented comparison of identical questions across the two snapshots, see [Agent SMITH](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki/Agent-SMITH).
 
 ---
 
@@ -295,5 +353,17 @@ WinPersistScope Relate Edition is an independent open-source project developed b
 Technology integration does not imply endorsement by the respective technology providers.
 
 ---
+
+## Project resources
+
+- [Public repository](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition)
+- [Judges' Guide](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/JUDGES-GUIDE.md)
+- [Official Screenshot Gallery](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SCREENSHOT-GALLERY.md)
+- [Official demonstration — YouTube](https://www.youtube.com/watch?v=PIcwgZKBZEg)
+- [Devpost submission](https://devpost.com/software/winpersistscope-relate-edition)
+
+---
+
+**WinPersistScope — From recorded observations to governed graph intelligence.**
 
 [Return to Wiki Home](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)

@@ -47,6 +47,16 @@ flowchart TD
     R --> V[Evidence binding and fact / claim validation]
     V --> A
     A --> E[Supporting evidence and execution details, when applicable]
+
+    classDef workspace fill:#102D3D,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    classDef ai fill:#302744,stroke:#C4ABF0,color:#F5EFFF,stroke-width:2px
+    classDef policy fill:#382F22,stroke:#FFCA66,color:#FFF3D6,stroke-width:2px
+    classDef evidence fill:#123C35,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+
+    class U,B workspace
+    class M ai
+    class S,G,C policy
+    class R,D,V,A,E evidence
 ```
 
 This is a conceptual overview, not a complete runtime call trace. Not every request requires a model invocation.

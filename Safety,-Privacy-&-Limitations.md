@@ -8,6 +8,8 @@ Safety, operational authority, privacy and scientific integrity are treated as e
 
 The Research Preview is not an antivirus, an autonomous remediation system or a substitute for professional incident response.
 
+**Research Preview v0.1.0 · Public release approved December 10, 2026.**
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/mission.svg" width="25" height="25" alt="" /> Responsible Investigation
@@ -145,7 +147,13 @@ The project does not require users to:
 
 Unexpected security warnings or incompatible environments should be investigated rather than bypassed.
 
-Public distribution qualification remains a separate process.
+### Public distribution and first launch
+
+The public portable Research Preview has undergone bounded Windows distribution validation. Download the [official release](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate), verify the published SHA-256 checksum and follow the [Setup Guide](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SETUP.md).
+
+Windows SmartScreen may display a first-launch reputation warning. A matching checksum confirms correspondence with the published artifact, not that the software is free from vulnerabilities. Follow the documented [first-launch guidance](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SETUP.md#windows-smartscreen--first-launch) without disabling security controls. Investigate unexpected warnings before proceeding.
+
+A successful environment check does not grant investigation authority or establish security certification.
 
 ---
 
@@ -168,7 +176,15 @@ However, local execution is not equivalent to an independent guarantee of zero n
 | Dependency acquisition | Separate user-initiated external activity |
 | GitHub | Subject to GitHub's own privacy policies |
 
-The project's complete distribution privacy review remains pending.
+### Privacy disclosure and qualification
+
+The [Privacy Notice](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md), version 1.1 dated December 10, 2026, documents the published Research Preview. A bounded public distribution disclosure review has been completed; comprehensive independent verification of network behavior, telemetry, storage and retention has not been completed.
+
+Local artifacts may contain user-entered questions, local paths and environment information. Protect them with appropriate operating-system access controls and review exports and diagnostic material before sharing. The intended workflows require neither a cloud AI account nor a cloud AI API key.
+
+### Privacy inquiries
+
+For privacy questions or requests concerning personal information handled by the project, contact [contato@opencanvaspro.com](mailto:contato@opencanvaspro.com) with the subject **WinPersistScope — Privacy Request**. Provide only the information necessary for the inquiry. Correspondence may be processed by the email provider; no fixed retention period is asserted in the notice. Requests concerning independent providers or information held solely on a user's device should be directed to the relevant provider or handled locally.
 
 No LGPD, GDPR or other regulatory compliance certification is claimed.
 
@@ -229,8 +245,18 @@ The project distinguishes functional observations, offline verification, control
 | Malware detection effectiveness | Not established |
 | Production-scale performance | Not established |
 | Comprehensive security assessment | Pending |
-| Complete distribution qualification | Pending |
+| Bounded Windows distribution validation | Completed for documented scenarios |
+| Comprehensive distribution qualification | Not established |
+| Independent network, storage and retention audit | Not completed |
 | Regulatory privacy compliance | Not claimed |
+
+### Bounded release validation
+
+Windows validation covered standard-user launch, dataset admission, deterministic Guided investigation on G02, optional local AI readiness, and selected SMITH investigations on both synthetic datasets. Graph layouts, progressive exploration, evidence inspection and conversation interactions were manually exercised. Original execution receipts were reconciled privately against the published package identity.
+
+An earlier VAR planning timeout remains a documented limitation. A conversation text-click crash was corrected and its focused Windows regression passed. Comprehensive independent security assessment, unrestricted question coverage and universal environment compatibility remain unestablished.
+
+See the [Release Status](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/RELEASE-STATUS.md) for the documented validation scope.
 
 Historical negative results and unresolved qualification conditions remain part of the scientific record.
 
@@ -242,7 +268,14 @@ See [Research & Scientific Evidence](https://github.com/OpenCanvas-Pro/WinPersis
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/contribute.svg" width="25" height="25" alt="" /> Licensing and Third-Party Technologies
 
-WinPersistScope Relate Edition is distributed under the MIT License for the project's licensed material.
+WinPersistScope Relate Edition is distributed under the MIT License for the project's licensed material. The root license preserves both copyright notices:
+
+```text
+Copyright (c) 2026 OpenCanvas Pro
+Copyright (c) 2026 Lucindo Tomiosso Junior
+```
+
+The consolidated notices preserve attribution and do not assert a transfer of copyright ownership.
 
 Third-party technologies remain subject to their respective licenses, copyright notices and distribution conditions.
 
@@ -257,7 +290,7 @@ The project also relies on .NET/WPF, Python and associated runtime packages.
 
 Upstream license labels do not replace artifact-specific redistribution verification.
 
-Complete distribution notices and applicable license texts must accompany the relevant distributed artifacts.
+Complete distribution notices and applicable license texts must accompany the relevant distributed artifacts. The published package includes licenses; this does not establish comprehensive independent verification of all artifact-specific redistribution obligations.
 
 See [Third-Party Notices](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/THIRD-PARTY-NOTICES.md) for technology references and licensing boundaries.
 
@@ -271,7 +304,7 @@ This repository is dedicated to the Neo4j Relate Hackathon submission and its as
 
 External code contributions, feature requests, public Issues and Pull Requests are not accepted for this edition.
 
-Community collaboration and ongoing product development are reserved for the main [WinPersistScope Desktop project](https://github.com/Lukskywalkerman/WinPersistScope), subject to its own contribution policy.
+Community collaboration and ongoing product development are reserved for the separate WinPersistScope Desktop project, subject to its own contribution policy. Repository policy governs acceptance of changes; it does not claim that GitHub technically prevents all external Pull Request creation.
 
 The Relate Edition contribution policy does not restrict the rights granted by the MIT License.
 
@@ -287,6 +320,9 @@ The following repository documents remain the primary references for project pol
 - [Third-Party Notices](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/THIRD-PARTY-NOTICES.md)
 - [Contribution Policy](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/CONTRIBUTING.md)
 - [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+- [Release Status](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/RELEASE-STATUS.md)
+- [Setup Guide](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SETUP.md)
+- [Troubleshooting](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/TROUBLESHOOTING.md)
 
 ---
 

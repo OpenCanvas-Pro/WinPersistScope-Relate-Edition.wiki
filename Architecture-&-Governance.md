@@ -8,6 +8,10 @@ The architecture places application-controlled contracts above language-model pr
 
 Its objective is bounded and auditable investigation assistance, rather than unrestricted autonomous execution.
 
+**Research Preview v0.1.0 · Public release approved December 10, 2026.**
+
+**The model does not control the evidence.**
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/mission.svg" width="25" height="25" alt="" /> Architectural Principles
@@ -46,6 +50,8 @@ The two Python runtime roles are explicitly distinguished in the integrated Rese
 
 Relate is accessed through a supervised CLI rather than native in-process .NET embedding.
 
+The Core environment includes both Python runtime roles and Relate. Ollama and Gemma are optional for interactive graph exploration and deterministic Guided investigation on G02. See the [Setup Guide](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SETUP.md) for the exact runtime versions and provisioning instructions.
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/cpu.svg" width="25" height="25" alt="" /> Conceptual System Architecture
@@ -74,11 +80,20 @@ flowchart TD
     A --> E[Supporting Evidence and Execution Details]
 
     C --> UI
+
+    classDef workspace fill:#102D3D,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    classDef ai fill:#302744,stroke:#C4ABF0,color:#F5EFFF,stroke-width:2px
+    classDef policy fill:#382F22,stroke:#FFCA66,color:#FFF3D6,stroke-width:2px
+    classDef evidence fill:#123C35,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    class U,UI,VIS,G,B workspace
+    class S,AI ai
+    class H,C policy
+    class R,D,V,A,E evidence
 ```
 
 The diagram illustrates conceptual responsibilities, not an exhaustive component diagram or runtime call trace.
 
-Local schema answers, deterministic responses and other supported paths may not require model inference or graph retrieval.
+Local schema answers, deterministic responses and other supported paths may not require model inference or graph retrieval. The diagram groups responsibilities; it does not imply that model planning always occurs before host assessment or that every admitted request requires a Relate query. The host retains authority over the proposed operation before execution.
 
 ---
 
@@ -127,6 +142,15 @@ The presence of a recorded entity in one corpus does not establish its presence 
 
 Integrity verification does not independently prove the authenticity of real-world endpoint observations.
 
+| Admitted snapshot | Nodes | Directed relationships | Persistent database |
+|---|---:|---:|---|
+| G02 | 51 | 47 | [Download .rl](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/raw/refs/heads/main/resources/datasets/g02-rev55/database.rl) |
+| G02-VAR-01 | 62 | 59 | [Download .rl](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/raw/refs/heads/main/resources/datasets/g02-var-01-rev1/database.rl) |
+
+[![Admitted synthetic datasets](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/02-datasets.png)](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/02-datasets.png)
+
+*The two synthetic snapshots provide distinct recorded contexts. Dataset counts alone are not proof of identity.*
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/evidence.svg" width="25" height="25" alt="" /> Evidence Contracts
@@ -147,6 +171,10 @@ These layers are related but not interchangeable.
 Ghosted visual context is not automatically admitted as answer evidence.
 
 Recorded provenance pointers identify documentary locations; they do not independently authenticate or reopen the original source material.
+
+[![Supporting evidence and execution details](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/15-16-supporting-evidence-and-execution-details.png)](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/15-16-supporting-evidence-and-execution-details.png)
+
+*Official application capture showing the separation of the answer, supporting evidence and execution diagnostics. Displayed diagnostics do not replace original execution receipts.*
 
 ---
 
@@ -172,6 +200,14 @@ Controlled clarification or rejection can prevent an unsupported operation, but 
 
 Correct containment must not be confused with correct semantic interpretation.
 
+### Direction-sensitive example
+
+With G02-VAR-01 admitted, the selected investigation `Show outgoing recorded connections of TASK-0000.` retrieved two outgoing `HAS_ACTION` relationships. The displayed claim, answer and narrative coverage metrics were each 2/2 for that selected result. This does not establish correct handling of all directional formulations.
+
+[![Directed relationship investigation](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/14-smith-VAR-directed-relationships.png)](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/14-smith-VAR-directed-relationships.png)
+
+*Selected documented result: direction is relative to the investigated subject. Highlighted evidence is distinct from surrounding visual context.*
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/icons/safety.svg" width="25" height="25" alt="" /> Controlled Investigation Lifecycle
@@ -193,6 +229,13 @@ flowchart TD
 
     G -->|Yes| H[Bounded evidence-grounded answer]
     G -->|No or uncertain| I[Controlled limited response or fallback]
+
+    classDef workspace fill:#102D3D,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    classDef policy fill:#382F22,stroke:#FFCA66,color:#FFF3D6,stroke-width:2px
+    classDef evidence fill:#123C35,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    class A,E,F workspace
+    class B,C,D,G,I policy
+    class H evidence
 ```
 
 This is a conceptual representation of the governance approach, not a claim that every runtime request follows an identical sequence.
@@ -219,6 +262,10 @@ Model availability does not establish semantic correctness.
 The application does not authorize the execution of recorded endpoint commands.
 
 Governed read-only investigation does not mean that installation, application state, exports or dependency management perform no local filesystem writes.
+
+[![Local environment verification](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/17-environment-readiness.png)](https://raw.githubusercontent.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/main/assets/screenshots/17-environment-readiness.png)
+
+*Official readiness capture. Dependency checks, model identity, current residency and investigation authorization are separate conditions.*
 
 ---
 
@@ -274,9 +321,17 @@ The Research Preview remains limited to:
 - One-hop SMITH connection retrieval.
 - At most 32 retrieved SMITH facts.
 
-Independent negative-dispatch and transition evidence remains incomplete.
+### Bounded release validation
 
-Unrestricted semantic generalization, arbitrary external dataset admission, complete distribution qualification and production security certification are not established.
+The maintainer approved the public portable Research Preview on December 10, 2026. Windows validation covered standard-user launch, dataset admission, deterministic G02 Guided investigation, optional local AI readiness and selected SMITH executions on both datasets. Graph layouts, progressive exploration, evidence inspection and conversation interactions were manually exercised. Original execution receipts were reconciled privately against the published package identity.
+
+For the selected same-question G02/VAR comparison, each execution returned 9/9 supported claims, 9/9 answer coverage and 7/9 displayed narrative coverage. Gemma participated in planning; final rendering used validated claims deterministically under the applicable budget policy. These are selected observations, not general model accuracy measurements.
+
+Earlier planning timeout observations remain relevant. The conversation text-click crash was corrected and its focused Windows regression passed. Independent negative-dispatch and transition evidence remains incomplete.
+
+Unrestricted semantic generalization, arbitrary external dataset admission, pristine-Windows qualification and production security certification are not established. The release has bounded distribution validation, not universal environment compatibility.
+
+See the [Release Status](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/RELEASE-STATUS.md) for the authoritative qualification scope and limitations.
 
 ---
 
@@ -293,6 +348,19 @@ The versioned repository documents remain the primary references for historical 
 - [Agent SMITH Investigation Cookbook](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md)
 - [Security Policy](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/SECURITY.md)
 - [Privacy Notice](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/PRIVACY.md)
+
+---
+
+## Official Demonstration & Hackathon Submission
+
+- [Official demonstration — YouTube (1:55)](https://www.youtube.com/watch?v=PIcwgZKBZEg)
+- [Neo4j Relate Hackathon 2026 — Devpost submission](https://devpost.com/software/winpersistscope-relate-edition)
+- [Official Screenshot Gallery](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/main/docs/SCREENSHOT-GALLERY.md)
+- [Public Research Preview v0.1.0](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate)
+
+**WinPersistScope — From recorded observations to governed graph intelligence.**
+
+An independent open-source project by OpenCanvas Pro™.
 
 ---
 
